@@ -22,7 +22,6 @@ Using Magist's historical data, our team conducted an exploratory and business-f
 5. Cross collaboration across the team member to achieve our goal.
 
 ## Resources
-* `/sql` – SQL queries used to explore and aggregate the Magist database.
-* `/visualizations` – Screenshots and links to our Tableau dashboards.
-*  – Final slide deck summarizing our findings and recommendation.
+* (https://github.com/GarciaAngie5/Magist-Partnership-Analysis/blob/main/Magist_Eniac.twbx) – SQL queries used to explore and aggregate the Magist database.
+*  https://github.com/GarciaAngie5/Magist-Partnership-Analysis/blob/main/Partnership%20Assestment.pdf – Final slide deck summarizing our findings and recommendation.
 
